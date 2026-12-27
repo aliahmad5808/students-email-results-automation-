@@ -55,7 +55,7 @@
     },
     {
       "parameters": {
-        "fromEmail": "aliahmadg6699@gmail.com",
+        "fromEmail": "your@gmail.com",
         "toEmail": "={{ $json.Email }}",
         "subject": "=Your Result - {{ $json.Name }}",
         "emailFormat": "=text",
